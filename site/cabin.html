@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>Eagle cabin</title><style>body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three'; import { loadCabin, LIGHT } from './js/cabin.js';
+const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); R.setSize(innerWidth, innerHeight); document.body.append(R.domElement);
+R.toneMapping = THREE.ACESFilmicToneMapping; R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.shadowMap.autoUpdate = false;
+const S = new THREE.Scene(), C = new THREE.PerspectiveCamera(70, innerWidth / innerHeight, .02, 100), cab = await loadCabin(); S.add(cab.root);
+const sun = new THREE.DirectionalLight(0xfff8ee, 0); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -1.7, right: 1.7, top: 1.7, bottom: -1.7, near: .1, far: 8 }); sun.shadow.bias = -.0004; sun.shadow.normalBias = .004; sun.target.position.set(0, .2, -.9); S.add(sun, sun.target);
+// reflections: the lit cabin itself, captured once from between the crew
+const cube = new THREE.WebGLCubeRenderTarget(256, { type: THREE.HalfFloatType }), cc = new THREE.CubeCamera(.05, 20, cube), pm = new THREE.PMREMGenerator(R);
+window.probe = () => { S.environment = null; cc.position.set(0, .55, -.85); cc.update(R, S); S.environment = pm.fromCubemap(cube.texture).texture; };
+window.light = ({ flood = 1, win = 0, sunI = 0, dir = [1, .8, -2] }) => { LIGHT.flood.value.setRGB(1, .9, .74).multiplyScalar(5.5 * flood); LIGHT.window.value.setRGB(.95, .97, 1).multiplyScalar(win); sun.intensity = sunI; sun.position.copy(sun.target.position).add(new THREE.Vector3(...dir).normalize().multiplyScalar(4)); R.shadowMap.needsUpdate = true; probe(); };
+window.view = (p, t, f = 70) => { C.fov = f; C.updateProjectionMatrix(); C.position.set(...p); C.lookAt(...t); draw(); };
+window.draw = () => R.render(S, C); Object.assign(window, { cab, R, S, C, sun }); light({}); view([0, .55, .1], [0, .35, -1.6]); window.apolloReady = true;
+</script>

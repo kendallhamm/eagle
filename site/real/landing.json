@@ -1,0 +1,197 @@
+{
+"audio": "real/landing.mp3",
+"start": "102:43:06.5",
+"contact": 153.3,
+"lines": [
+[
+1.2,
+"Aldrin",
+"700 feet, 21 down, 33 degrees."
+],
+[
+5.5,
+"Aldrin",
+"600 feet, down at 19."
+],
+[
+9.5,
+"Aldrin",
+"540 feet, down at 30. Down at 15."
+],
+[
+19.8,
+"Aldrin",
+"Okay, 400 feet, down at 9. 58 forward."
+],
+[
+26.1,
+"Aldrin",
+"350 feet, down at 4. 330, 3½ down."
+],
+[
+35.7,
+"Aldrin",
+"Okay, you're pegged on horizontal velocity."
+],
+[
+39.9,
+"Aldrin",
+"300 feet, down 3½, 47 forward. Slow it up."
+],
+[
+45.5,
+"Aldrin",
+"1½ down. Ease her down. 270."
+],
+[
+50.6,
+"Armstrong",
+"Okay, how's the fuel?"
+],
+[
+54.4,
+"Aldrin",
+"Eight percent."
+],
+[
+58.4,
+"Aldrin",
+"I got the shadow out there."
+],
+[
+61.2,
+"Aldrin",
+"250, down at 2½, 19 forward."
+],
+[
+67.1,
+"Aldrin",
+"Altitude, velocity lights."
+],
+[
+69.7,
+"Aldrin",
+"3½ down, 220 feet, 13 forward."
+],
+[
+76.3,
+"Aldrin",
+"11 forward. Coming down nicely. 200 feet, 4½ down."
+],
+[
+80.1,
+"Aldrin",
+"5½ down."
+],
+[
+84.7,
+"Aldrin",
+"160 feet, 6½ down. 5½ down, 9 forward. You're looking good."
+],
+[
+93.1,
+"Aldrin",
+"120 feet."
+],
+[
+98.7,
+"Aldrin",
+"100 feet, 3½ down, 9 forward. Five percent. Quantity light."
+],
+[
+108.0,
+"Aldrin",
+"Okay. 75 feet. And it's looking good. Down a half, 6 forward."
+],
+[
+115.4,
+"Houston",
+"60 seconds."
+],
+[
+117.2,
+"Aldrin",
+"Light's on."
+],
+[
+121.4,
+"Aldrin",
+"60 feet, down 2½. 2 forward. 2 forward. That's good."
+],
+[
+130.6,
+"Aldrin",
+"40 feet, down 2½. Picking up some dust."
+],
+[
+134.6,
+"Aldrin",
+"30 feet, 2½ down."
+],
+[
+138.6,
+"Aldrin",
+"4 forward. Drifting to the right a little. 20 feet, down a half."
+],
+[
+144.3,
+"Houston",
+"30 seconds."
+],
+[
+145.9,
+"Aldrin",
+"Drifting forward just a little bit; that's good."
+],
+[
+153.3,
+"Aldrin",
+"Contact light."
+],
+[
+156.8,
+"Armstrong",
+"Shutdown."
+],
+[
+158.3,
+"Aldrin",
+"Okay. Engine stop. ACA out of detent."
+],
+[
+160.1,
+"Armstrong",
+"Out of detent. Auto."
+],
+[
+161.1,
+"Aldrin",
+"Mode control, both auto. Descent engine command override, off. Engine arm, off. 413 is in."
+],
+[
+170.5,
+"Houston",
+"We copy you down, Eagle."
+],
+[
+172.8,
+"Armstrong",
+"Houston, Tranquility Base here. The Eagle has landed."
+],
+[
+179.3,
+"Houston",
+"Roger, Twan… Tranquility. We copy you on the ground. You got a bunch of guys about to turn blue. We're breathing again. Thanks a lot."
+],
+[
+189.8,
+"Aldrin",
+"Thank you."
+],
+[
+191.6,
+"Houston",
+"You're looking good here."
+]
+]
+}
